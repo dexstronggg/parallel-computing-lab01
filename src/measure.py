@@ -34,7 +34,6 @@ def main():
         ])
 
     samples = []
-    # Rotate method order so no method always runs first.
     for trial in range(12):
         shift = trial % len(methods)
         for name, multiply in methods[shift:] + methods[:shift]:
